@@ -43795,5 +43795,18 @@
     "start_date_local": "2026-11-26T09:58:48Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 21252.7,
+    "elevation_gain": 93.0,
+    "id": "21169730225",
+    "moving_time": 6839.0,
+    "name": "Seattle Half Marathon \u2601\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T08:40:35Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
