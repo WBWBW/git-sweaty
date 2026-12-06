@@ -43821,5 +43821,18 @@
     "start_date_local": "2026-12-03T09:56:09Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 5136.1,
+    "elevation_gain": 25.0,
+    "id": "21253543227",
+    "moving_time": 1927.0,
+    "name": "Sunday Morning Run \u2601\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T09:14:13Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
