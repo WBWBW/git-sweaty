@@ -43886,5 +43886,18 @@
     "start_date_local": "2026-12-11T08:54:08Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 12026.0,
+    "elevation_gain": 34.3,
+    "id": "21336724580",
+    "moving_time": 4427.0,
+    "name": "Sunday Lunch Run \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T11:26:35Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
