@@ -43899,5 +43899,18 @@
     "start_date_local": "2026-12-13T11:26:35Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 9603.4,
+    "elevation_gain": 19.5,
+    "id": "21346002138",
+    "moving_time": 3556.0,
+    "name": "Monday Morning Run \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-14T09:28:42Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
