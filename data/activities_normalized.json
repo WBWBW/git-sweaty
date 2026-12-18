@@ -43925,5 +43925,31 @@
     "start_date_local": "2026-12-16T09:58:55Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 9068.0,
+    "elevation_gain": 20.2,
+    "id": "21380944010",
+    "moving_time": 3352.0,
+    "name": "Thursday Morning Run \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-17T10:21:18Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 6217.0,
+    "elevation_gain": 76.9,
+    "id": "21390700561",
+    "moving_time": 2292.0,
+    "name": "Shorter Hill Repeats \u2601\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-18T09:45:55Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
