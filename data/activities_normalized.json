@@ -43951,5 +43951,31 @@
     "start_date_local": "2026-12-18T09:45:55Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 12062.9,
+    "elevation_gain": 20.2,
+    "id": "21414012928",
+    "moving_time": 4546.0,
+    "name": "Sunday Morning Run \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-20T10:25:16Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 9031.7,
+    "elevation_gain": 20.2,
+    "id": "21424640430",
+    "moving_time": 3275.0,
+    "name": "Monday Morning Run \u2601\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-21T09:43:53Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
