@@ -43977,5 +43977,18 @@
     "start_date_local": "2026-12-21T09:43:53Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 9805.9,
+    "elevation_gain": 20.3,
+    "id": "21447006849",
+    "moving_time": 3383.0,
+    "name": "1km Repeats \u2601\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-23T10:30:24Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
