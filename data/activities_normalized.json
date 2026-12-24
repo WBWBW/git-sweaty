@@ -43990,5 +43990,18 @@
     "start_date_local": "2026-12-23T10:30:24Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 6536.5,
+    "elevation_gain": 20.1,
+    "id": "21458027958",
+    "moving_time": 2456.0,
+    "name": "Thursday Morning Run \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T10:25:49Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
