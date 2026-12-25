@@ -44003,5 +44003,18 @@
     "start_date_local": "2026-12-24T10:25:49Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 8232.3,
+    "elevation_gain": 20.1,
+    "id": "21466314416",
+    "moving_time": 2886.0,
+    "name": "Rolling 400s \u2601\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T10:43:37Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
