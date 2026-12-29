@@ -44029,5 +44029,18 @@
     "start_date_local": "2026-12-27T09:12:34Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 7042.2,
+    "elevation_gain": 15.1,
+    "id": "21513313460",
+    "moving_time": 2641.0,
+    "name": "Tuesday Morning Run \u2601\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T09:31:40Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
