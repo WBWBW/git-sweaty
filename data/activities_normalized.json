@@ -44042,5 +44042,18 @@
     "start_date_local": "2026-12-29T09:31:40Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 7228.7,
+    "elevation_gain": 20.1,
+    "id": "21537974212",
+    "moving_time": 2479.0,
+    "name": "Tempo 4km \u2601\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T09:57:53Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
